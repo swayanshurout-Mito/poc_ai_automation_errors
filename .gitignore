@@ -1,0 +1,11 @@
+# Pipeline artifacts
+.pipeline/
+semgrep-findings.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+*.egg-info/

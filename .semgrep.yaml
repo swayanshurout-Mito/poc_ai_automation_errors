@@ -1,0 +1,3 @@
+# Semgrep + Cursor auto-fix PoC
+# Run script: ./scripts/run_semgrep.sh
+# Or: semgrep scan --config p/python markitdown/
